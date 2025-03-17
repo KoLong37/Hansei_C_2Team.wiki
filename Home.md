@@ -1,1 +1,6 @@
-Welcome to the Hansei_C_2Team wiki!
+# 한세대 C프로그래밍 기초 2조
+
+작성자: 채유빈, 황혜원
+
+***
+
