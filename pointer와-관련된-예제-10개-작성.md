@@ -23,6 +23,8 @@ int main() {
 
 ###  예제 2: 포인터를 이용한 값 변경
 
+```
+
 ```c
 #include <stdio.h>
 
