@@ -1,6 +1,6 @@
 ### 예제 1: 포인터 기본 사용
 
-```cpp
+```c
 #include <stdio.h>
 
 int main() {
@@ -26,7 +26,7 @@ int main() {
 
 
 
-```cpp
+```c
 #include <stdio.h>
 
 void update(int *ptr) {
@@ -53,7 +53,7 @@ int main() {
 
 ###  예제 3: 배열과 포인터
 
-```cpp
+```c
 #include <stdio.h>
 
 int main() {
@@ -79,7 +79,7 @@ int main() {
 
 ###  예제 4: 포인터 배열
 
-```cpp
+```c
 #include <stdio.h>
 
 int main() {
@@ -104,7 +104,7 @@ int main() {
 
 ###  예제 5: 이중 포인터 사용
 
-```cpp
+```c
 #include <stdio.h>
 
 int main() {
@@ -129,7 +129,7 @@ int main() {
 
 ###  예제 6: 문자열과 포인터
 
-```cpp
+```c
 #include <stdio.h>
 
 int main() {
@@ -154,7 +154,7 @@ int main() {
 
 ###  예제 7: 포인터로 배열 전달
 
-```cpp
+```c
 #include <stdio.h>
 
 void print(int *arr, int size) {
@@ -181,7 +181,7 @@ int main() {
 
 ###  예제 8: 포인터 산술 연산
 
-```cpp
+```c
 #include <stdio.h>
 
 int main() {
@@ -207,7 +207,7 @@ int main() {
 
 ###  예제 9: 포인터를 이용한 구조체 접근
 
-```cpp
+```c
 #include <stdio.h>
 
 typedef struct {
@@ -235,7 +235,7 @@ int main() {
 
 ###  예제 10: malloc을 이용한 동적 메모리 할당
 
-```cpp
+```c
 #include <stdio.h>
 #include <stdlib.h>
 
